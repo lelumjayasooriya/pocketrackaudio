@@ -1,0 +1,150 @@
+@font-face { font-family: Geist; src: url(assets/geist.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Geist Mono"; src: url(assets/geist_mono.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+
+:root {
+  --yellow: #FFF509;
+  --black: #14130C;
+  --panel: #212018;
+  --line: #4A4739;
+  --light: #E7E2D5;
+  --quiet: #CCC7B5;
+  --on-yellow: #1F1D00;
+  --edge: max(1.25rem, calc((100vw - 78rem) / 2));
+  --gap: clamp(4.5rem, 10vw, 8.5rem);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--black); color: var(--light); font: 1.125rem/1.55 Geist, system-ui, sans-serif; }
+img { display: block; max-width: 100%; height: auto; }
+h1, h2, h3, p, ul, dl, dd, fieldset, table { margin: 0; padding: 0; }
+h1, h2 { font-weight: 850; letter-spacing: -.045em; line-height: .95; text-wrap: balance; }
+h2 { font-size: clamp(2.5rem, 6.5vw, 5.25rem); }
+h3 { font-size: 1.375rem; font-weight: 750; letter-spacing: -.02em; line-height: 1.2; }
+p { max-width: 36em; text-wrap: pretty; }
+a { color: inherit; text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: .15em; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+
+.yellow { background: var(--yellow); color: var(--on-yellow); }
+.cream { background: var(--light); color: var(--black); }
+.panel { background: var(--panel); }
+section { padding: var(--gap) var(--edge); }
+.shot { border: 1px solid var(--line); border-radius: .75rem; width: 100%; }
+
+.skip { position: absolute; left: 1rem; top: -5rem; z-index: 2; padding: .5rem 1rem; background: var(--black); color: var(--light); }
+.skip:focus { top: 1rem; }
+
+/* Header and footer */
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1.5rem; padding: 1rem var(--edge); }
+.brand { display: flex; align-items: center; gap: .6rem; font-size: 1.375rem; font-weight: 850; letter-spacing: -.04em; text-decoration: none; }
+nav { display: flex; gap: 1.25rem; font-size: 1rem; font-weight: 600; }
+nav a { padding: .6rem 0; text-decoration: none; }
+nav a:hover, nav [aria-current] { text-decoration: underline; text-decoration-thickness: .15em; }
+footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 2rem; padding: 2rem var(--edge); border-top: 1px solid var(--line); color: var(--quiet); font-size: 1rem; }
+footer span { overflow-wrap: anywhere; }
+
+/* Hero */
+.hero { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: center; gap: 2rem; padding-block: 1rem 4rem; overflow: hidden; }
+.hero h1 { font-size: clamp(3.25rem, 8.2vw, 7.5rem); line-height: .88; }
+.hero p { margin-top: 1.75rem; font-size: 1.25rem; font-weight: 500; line-height: 1.45; max-width: 30em; }
+.hero .small { margin-top: 1rem; font-size: 1rem; }
+.soon { font-size: 1.5rem !important; font-weight: 800 !important; letter-spacing: -.025em; }
+.play { display: inline-block; margin-top: 1.75rem; padding: 1rem 1.5rem; border-radius: .5rem; background: var(--on-yellow); color: var(--yellow); font-weight: 750; text-decoration: none; }
+.deck { position: relative; width: 118%; }
+/* The record picture is stored flat. This matrix puts back the tilt it has in the logo, so it turns like a real record. */
+.tilt { transform: matrix(.8807, .0524, .0524, .977, 0, 0); }
+.tilt img { width: 100%; }
+.deck button { position: absolute; left: 0; bottom: 0; min-height: 2.75rem; padding: .5rem 1rem; border: 2px solid; border-radius: .5rem; background: var(--yellow); color: inherit; font: 600 1rem Geist, system-ui, sans-serif; cursor: pointer; }
+.deck button:hover { background: var(--on-yellow); color: var(--yellow); }
+@media (prefers-reduced-motion: no-preference) {
+  .spin img { animation: turn 14s linear infinite; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .deck button { display: none; }
+}
+@keyframes turn { to { transform: rotate(1turn); } }
+
+/* The app */
+.app { padding-top: 0; background: linear-gradient(var(--yellow) 0 clamp(4rem, 12vw, 11rem), var(--black) 0); }
+.app .words { display: grid; grid-template-columns: 1.4fr 1fr; gap: 1.5rem 4rem; align-items: end; margin-top: 3.5rem; }
+
+/* Real sounds */
+.sounds { padding-bottom: 0; }
+.sounds > p { margin-top: 1.5rem; }
+.names { max-width: none; margin-top: 3rem; font-size: clamp(1.625rem, 3.9vw, 3.1rem); font-weight: 750; letter-spacing: -.035em; line-height: 1.16; text-wrap: wrap; }
+.more { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 4rem; margin-top: 3.5rem; padding-top: 2rem; border-top: 2px solid; }
+.more p { margin-top: .5rem; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin: 3.5rem 0 0; padding-bottom: var(--gap); }
+.pair figure { margin: 0; }
+.pair figcaption { margin-top: .75rem; font-size: 1rem; }
+
+/* Write and record */
+.write { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 3rem 5rem; align-items: center; padding-left: 0; }
+.write .shot { border-left: 0; border-radius: 0 .75rem .75rem 0; }
+.write dl { margin-top: 2.5rem; }
+.write dt { font-weight: 750; font-size: 1.25rem; letter-spacing: -.02em; }
+.write dd { color: var(--quiet); }
+.write dd + dt { margin-top: 1.25rem; }
+
+/* Mix */
+.mix > p { margin: 1.5rem 0 3rem; }
+.effects { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem 2rem; margin-top: 2rem; list-style: none; font-size: 1.375rem; font-weight: 700; letter-spacing: -.02em; }
+.effects li:first-child { color: var(--yellow); }
+
+/* Export */
+.export { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 2.5rem 5rem; }
+.export p { margin-top: 1.5rem; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+th, td { padding: 1.1rem 1rem 1.1rem 0; border-bottom: 2px solid; vertical-align: baseline; }
+th:last-child, td:last-child { padding-right: 0; }
+thead th { padding-top: 0; font-size: 1rem; font-weight: 600; }
+tbody th { font-size: clamp(1.5rem, 3vw, 2.25rem); font-weight: 850; letter-spacing: -.04em; line-height: 1; }
+td { font: 500 1rem/1.4 "Geist Mono", ui-monospace, monospace; }
+
+/* Private */
+.no { list-style: none; font-size: clamp(2.5rem, 8.6vw, 7.75rem); font-weight: 850; letter-spacing: -.05em; line-height: .98; }
+.private h2 { margin-bottom: 2rem; font-size: 1.5rem; letter-spacing: -.02em; }
+.private .words { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 4rem; margin-top: 3rem; color: var(--quiet); }
+
+/* Dark or light */
+.theme { display: grid; grid-template-columns: 1fr auto; gap: 2rem; align-items: end; }
+.theme fieldset { display: flex; border: 2px solid var(--line); border-radius: .5rem; min-width: 0; }
+.theme label { position: relative; padding: .6rem 1.25rem; font-weight: 650; cursor: pointer; }
+.theme input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: pointer; }
+.theme label:has(:checked) { background: var(--yellow); color: var(--on-yellow); border-radius: .3rem; }
+.theme label:has(:focus-visible) { outline: 3px solid var(--light); outline-offset: 4px; }
+.theme img { grid-column: 1 / -1; }
+.theme:has([value=light]:checked) .dark, .theme:has([value=dark]:checked) .light { display: none; }
+.hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+.last h2 { font-size: clamp(3rem, 10vw, 9rem); }
+.last p { margin-top: 1.75rem; }
+
+/* Privacy, support, 404 */
+.page { padding: clamp(2.5rem, 7vw, 5rem) var(--edge) var(--gap); }
+.page h1 { font-size: clamp(2.75rem, 8vw, 6rem); max-width: 10em; }
+.page > p, .page .text { max-width: 42rem; }
+.page h1 + * { margin-top: 2.5rem; }
+.text p + p { margin-top: 1.25rem; }
+.text h2 { margin: 2.75rem 0 .6rem; font-size: 1.5rem; font-weight: 750; letter-spacing: -.025em; line-height: 1.2; }
+.text p { overflow-wrap: anywhere; }
+.mail { font-size: 1.375rem; font-weight: 700; }
+
+@media (max-width: 56rem) {
+  .hero, .app .words, .write, .export, .private .words { grid-template-columns: minmax(0, 1fr); }
+  .hero { gap: 1.5rem; padding-bottom: 3rem; }
+  .deck { width: min(115%, 36rem); }
+  .deck button { position: static; margin-top: 1rem; }
+  .write { padding-right: 0; }
+  .write > div { padding: 0 var(--edge); }
+  .write .shot { width: calc(100% - var(--edge)); }
+}
+@media (max-width: 40rem) {
+  body { font-size: 1.0625rem; }
+  .hero p { margin-top: 1.25rem; font-size: 1.125rem; }
+  .pair, .more, .theme { grid-template-columns: minmax(0, 1fr); }
+  .theme fieldset { justify-self: start; }
+  th, td { padding-right: .6rem; }
+  td { font-size: .875rem; }
+}
