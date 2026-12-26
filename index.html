@@ -40,6 +40,7 @@
   <a class="brand" href="index.html"><img src="assets/icon-180.png" width="48" height="48" alt="">Pocketrack</a>
   <nav aria-label="Main">
     <a href="index.html#features">Features</a>
+    <a href="index.html#guide">Guide</a>
     <a href="support.html">Support</a>
     <a href="privacy.html">Privacy</a>
   </nav>
@@ -50,9 +51,7 @@
   <div>
     <h1>A music studio in your pocket.</h1>
     <p>Record your voice, play real instruments, build beats and mix a full song. All on your phone, all offline.</p>
-    <!-- When the app is public, replace this line here and near the end of the page with:
-         <a class="play" href="https://play.google.com/store/apps/details?id=com.geniusbuild.daw">Get Pocketrack on Google Play</a> -->
-    <p class="soon">Coming soon to Google Play</p>
+    <a class="play" href="https://play.google.com/store/apps/details?id=com.geniusbuild.daw"><img src="assets/google-play-badge.png" width="646" height="250" alt="Get it on Google Play"></a>
     <p class="small">For Android 10 or newer. Phones and tablets.</p>
   </div>
   <div class="deck">
@@ -179,14 +178,315 @@
   <img class="shot light" src="assets/theme-light.webp" width="1607" height="723" loading="lazy" alt="The song timeline in the light theme">
 </section>
 
+<!-- The words come from USER_GUIDE.md. Change both together. -->
+<section class="guide" id="guide">
+  <h2>User guide</h2>
+  <p>Everything from your first song to the final export.</p>
+  <div class="reader">
+<div class="book">
+<div class="leaf cover" hidden>
+<p class="title">Pocketrack User Guide</p>
+<div class="tilt"><img src="assets/record.webp" width="900" height="900" loading="lazy" alt=""></div>
+<p>Version 1.0 · Genius Build</p>
+<button type="button">Open the guide</button>
+</div>
+
+<div class="leaf" tabindex="-1" role="group" aria-labelledby="guide-contents">
+<h3 id="guide-contents">Contents</h3>
+<p>Pocketrack is a music studio for Android phones and tablets. It works in landscape, needs Android 10 or newer, and doesn't need the internet.</p>
+<ol class="contents">
+  <li><a href="#guide-1">Make your first song in 5 minutes</a></li>
+  <li><a href="#guide-2">Home screen</a></li>
+  <li><a href="#guide-3">Studio screen</a></li>
+  <li><a href="#guide-4">Tracks</a></li>
+  <li><a href="#guide-5">Record your voice or an instrument</a></li>
+  <li><a href="#guide-6">Play keys and drum pads</a></li>
+  <li><a href="#guide-7">Timeline</a></li>
+  <li><a href="#guide-8">Edit notes (piano roll)</a></li>
+  <li><a href="#guide-9">Edit recordings</a></li>
+  <li><a href="#guide-10">Change sounds</a></li>
+  <li><a href="#guide-11">Mixer and effects</a></li>
+  <li><a href="#guide-12">Export and share</a></li>
+  <li><a href="#guide-13">Saving and backup</a></li>
+  <li><a href="#guide-14">Problems and answers</a></li>
+  <li><a href="#guide-15">Privacy</a></li>
+</ol>
+</div>
+
+<article class="leaf" id="guide-1" tabindex="-1" aria-labelledby="guide-1-title">
+<h3 id="guide-1-title">1. Make your first song in 5 minutes</h3>
+<ol>
+  <li>Tap <strong>Beat maker</strong>, then <strong>Create</strong>.</li>
+  <li>Press <strong>Play</strong> to hear the starting beat.</li>
+  <li>Tap <strong>Add</strong>, choose <strong>Instrument…</strong>, then <strong>Grand Piano</strong>.</li>
+  <li>Tap the <strong>Play</strong> button next to the instrument name to open the piano keys, and try a few notes.</li>
+  <li>Press the red <strong>Record</strong> button. After a one-bar count-in, play along.</li>
+  <li>Press <strong>Stop</strong>. Your notes appear on the timeline.</li>
+  <li>Tap <strong>⋮</strong>, choose <strong>Export song</strong>, then <strong>Export and share</strong>.</li>
+</ol>
+<p>To see how a full song is built, open <strong>Demo: First Light</strong>.</p>
+</article>
+
+<article class="leaf" id="guide-2" tabindex="-1" aria-labelledby="guide-2-title">
+<h3 id="guide-2-title">2. Home screen</h3>
+<h4>Start a new song</h4>
+<ul>
+  <li><strong>Empty song:</strong> one audio track, ready to record</li>
+  <li><strong>Beat maker:</strong> drums, 808 bass and keys</li>
+  <li><strong>Demo: First Light:</strong> a finished song to explore</li>
+</ul>
+<p>You can set the name, tempo, time signature, key and sample rate first. Some choices are hidden for Beat maker and the demo.</p>
+<h4>Sound check</h4>
+<ul>
+  <li>Tap <strong>Left</strong> and <strong>Right</strong> to test each speaker.</li>
+  <li><strong>Sample rate:</strong> 44.1 kHz suits most music. You can only change it while no song is open.</li>
+</ul>
+<h4>Your songs</h4>
+<ul>
+  <li>Tap a song to open it.</li>
+  <li>Tap the <strong>star</strong> to keep it at the top.</li>
+  <li>Search by name, or sort by newest, name or largest.</li>
+  <li>Tap <strong>⋮</strong> on a song to rename, duplicate, share, delete or see <strong>Earlier versions</strong>.</li>
+  <li>The sun or moon button changes between light and dark themes.</li>
+</ul>
+</article>
+
+<article class="leaf" id="guide-3" tabindex="-1" aria-labelledby="guide-3-title">
+<h3 id="guide-3-title">3. Studio screen</h3>
+<table>
+  <thead><tr><th scope="col">Button</th><th scope="col">What it does</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Folder</th><td>Saves and goes back to your songs</td></tr>
+    <tr><th scope="row">Return to start</th><td>Moves to the beginning</td></tr>
+    <tr><th scope="row">Play / Pause</th><td>Plays, or pauses where you are</td></tr>
+    <tr><th scope="row">Stop</th><td>Goes back to where playback started. Press again for the beginning</td></tr>
+    <tr><th scope="row">Record</th><td>Starts recording</td></tr>
+    <tr><th scope="row">Loop</th><td>Repeats the loop area</td></tr>
+    <tr><th scope="row">Number display</th><td>Shows your position. Tap it to change name, tempo, time signature and key</td></tr>
+    <tr><th scope="row">Click</th><td>Metronome</td></tr>
+    <tr><th scope="row">Grid (1/16)</th><td>Sets how notes and clips snap into place</td></tr>
+    <tr><th scope="row">Mixer</th><td>Opens the full mixer</td></tr>
+    <tr><th scope="row">⋮</th><td>Keys, channel strip, import, export and settings</td></tr>
+  </tbody>
+</table>
+</article>
+
+<article class="leaf" id="guide-4" tabindex="-1" aria-labelledby="guide-4-title">
+<h3 id="guide-4-title">4. Tracks</h3>
+<p>Tap <strong>Add</strong> to create a track. A song can have up to <strong>16</strong>.</p>
+<ul>
+  <li><strong>Audio (record):</strong> for your voice or a real instrument</li>
+  <li><strong>Drum kit:</strong> 16 drum sounds</li>
+  <li><strong>Instrument…:</strong> piano, organ, mallets, harp, guitar, bass and synths</li>
+  <li><strong>Sampler:</strong> plays your own sound across the keyboard</li>
+  <li><strong>Import audio file:</strong> adds a file from your phone</li>
+</ul>
+<h4>On each track</h4>
+<ul>
+  <li><strong>M</strong> mutes it, <strong>S</strong> plays it alone, and <strong>R</strong> makes it ready to record.</li>
+  <li>Press and hold the track name to edit its sound, rename, duplicate, move or delete it.</li>
+  <li>Double-tap the name of an instrument or drum track to edit its sound.</li>
+</ul>
+</article>
+
+<article class="leaf" id="guide-5" tabindex="-1" aria-labelledby="guide-5-title">
+<h3 id="guide-5-title">5. Record your voice or an instrument</h3>
+<ol>
+  <li>Plug in <strong>wired headphones</strong>. Bluetooth sounds arrive late.</li>
+  <li>Select an audio track, or tap <strong>R</strong> on it.</li>
+  <li>Move the playhead to where you want to start. Make sure the song is stopped.</li>
+  <li>Press <strong>Record</strong> and allow the microphone the first time.</li>
+  <li>Wait for the count-in, then perform.</li>
+  <li>Press <strong>Stop</strong>.</li>
+</ol>
+<h4>Good to know</h4>
+<ul>
+  <li>A new take replaces what was on that part of the track. <strong>Undo</strong> brings the old part back.</li>
+  <li>To record several tracks together, tap <strong>R</strong> on each one.</li>
+  <li>To turn off the count-in, tap the number display.</li>
+  <li>Recording continues if you leave the app, until you stop it.</li>
+</ul>
+</article>
+
+<article class="leaf" id="guide-6" tabindex="-1" aria-labelledby="guide-6-title">
+<h3 id="guide-6-title">6. Play keys and drum pads</h3>
+<p>Select an instrument or drum track, then tap <strong>Play</strong> beside its sound name.</p>
+<ul>
+  <li>Touch <strong>lower</strong> on a key or pad to play louder.</li>
+  <li>Use the arrows to change octave.</li>
+  <li><strong>Scale</strong> shows only the notes in your song's key.</li>
+  <li><strong>Hold</strong> keeps notes sounding after you lift your finger.</li>
+  <li>You can also connect a <strong>MIDI keyboard</strong>. It plays the selected track.</li>
+</ul>
+</article>
+
+<article class="leaf" id="guide-7" tabindex="-1" aria-labelledby="guide-7-title">
+<h3 id="guide-7-title">7. Timeline</h3>
+<h4>Move around</h4>
+<ul>
+  <li>Drag an empty area to scroll, and pinch to zoom.</li>
+  <li>Use <strong>−</strong>, <strong>+</strong> and the fit button in the corner.</li>
+  <li>Tap or drag the ruler at the top to move the playhead.</li>
+</ul>
+<h4>Work with clips</h4>
+<ul>
+  <li><strong>Tap</strong> to select. <strong>Drag</strong> a selected clip to move it.</li>
+  <li><strong>Drag the edge</strong> of a selected clip to make it shorter or longer.</li>
+  <li><strong>Double-tap</strong> to open it.</li>
+  <li><strong>Double-tap an empty place</strong> on an instrument or drum track to make a new clip.</li>
+  <li><strong>Press and hold</strong> for Edit, Split at playhead, Duplicate, Repeat, Rename and Delete.</li>
+</ul>
+<p><strong>Make a loop:</strong> press and hold the ruler, then drag. Drag the ends to change it.</p>
+</article>
+
+<article class="leaf" id="guide-8" tabindex="-1" aria-labelledby="guide-8-title">
+<h3 id="guide-8-title">8. Edit notes (piano roll)</h3>
+<p>Double-tap an instrument or drum clip.</p>
+<h4>Draw mode</h4>
+<ul>
+  <li>Tap an empty place to add a note.</li>
+  <li>Double-tap a note to delete it.</li>
+</ul>
+<h4>Select mode</h4>
+<ul>
+  <li>Drag across empty space to select several notes.</li>
+</ul>
+<h4>In both modes</h4>
+<ul>
+  <li>Drag a note to move it. Drag its right end to change its length.</li>
+  <li><strong>Quantise</strong> moves notes onto the grid. Use 50% or 75% for a more natural feel.</li>
+  <li><strong>VEL</strong> sets how loud notes are.</li>
+  <li>The arrows move selected notes up or down one octave.</li>
+  <li><strong>All</strong> selects everything.</li>
+</ul>
+</article>
+
+<article class="leaf" id="guide-9" tabindex="-1" aria-labelledby="guide-9-title">
+<h3 id="guide-9-title">9. Edit recordings</h3>
+<p>Double-tap an audio clip.</p>
+<ul>
+  <li>Tap the waveform to place the playhead, then tap <strong>Split</strong>.</li>
+  <li>Turn <strong>Gain</strong> to make the clip louder or quieter.</li>
+  <li>Use <strong>Fade in</strong> and <strong>Fade out</strong> for smooth starts and endings.</li>
+  <li><strong>Repeat</strong> loops the clip.</li>
+</ul>
+</article>
+
+<article class="leaf" id="guide-10" tabindex="-1" aria-labelledby="guide-10-title">
+<h3 id="guide-10-title">10. Change sounds</h3>
+<p>Tap the sound name in the bottom panel.</p>
+<ul>
+  <li><strong>Instruments:</strong> choose another sound, or adjust its knobs.</li>
+  <li><strong>Drums:</strong> tap a pad, then change its level, pan, tune and decay. Switch between <strong>Real kit</strong> and <strong>Electronic kit</strong>.</li>
+  <li><strong>Sampler:</strong> tap <strong>Choose a sound</strong>, then set the root key, start, end and loop.</li>
+</ul>
+<h4>Using knobs and faders</h4>
+<ul>
+  <li>Drag up or down on a knob.</li>
+  <li>Double-tap to reset it.</li>
+  <li>Tap the number under a knob to type a value.</li>
+  <li>Add a second finger while dragging for fine control.</li>
+</ul>
+</article>
+
+<article class="leaf" id="guide-11" tabindex="-1" aria-labelledby="guide-11-title">
+<h3 id="guide-11-title">11. Mixer and effects</h3>
+<p>Tap <strong>Mixer</strong> to see every track side by side.</p>
+<ul>
+  <li>Drag the faders for volume, and the small slider for left and right (pan).</li>
+  <li>Tap <strong>FX</strong> on a track to see its effects.</li>
+  <li><strong>Stereo Out</strong> controls the whole song and can have effects too.</li>
+  <li>If a meter turns <strong>red</strong>, the sound is too loud. Lower the fader.</li>
+</ul>
+<p>Each track can have up to <strong>8 effects</strong>. Tap <strong>Add FX</strong> to add one.</p>
+<table>
+  <thead><tr><th scope="col">Effect</th><th scope="col">Use it to</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Channel EQ</th><td>Shape bass, middle and treble</td></tr>
+    <tr><th scope="row">Opto Comp</th><td>Even out loud and quiet parts</td></tr>
+    <tr><th scope="row">Tape Delay</th><td>Add echoes in time with the song</td></tr>
+    <tr><th scope="row">Room Verb</th><td>Add space</td></tr>
+    <tr><th scope="row">Stereo Chorus</th><td>Make a sound wider and richer</td></tr>
+    <tr><th scope="row">Saturator</th><td>Add warmth or grit</td></tr>
+    <tr><th scope="row">Limiter</th><td>Stop loud peaks</td></tr>
+  </tbody>
+</table>
+<ul>
+  <li>Tap <strong>On</strong> to bypass an effect and compare.</li>
+  <li>Use the arrows to change the order of effects.</li>
+  <li><strong>In the EQ:</strong> drag a numbered point to change the sound, and pinch to make it wider or narrower.</li>
+</ul>
+<p><strong>Easy starting point for vocals:</strong> EQ, then Opto Comp, then a little Room Verb.</p>
+</article>
+
+<article class="leaf" id="guide-12" tabindex="-1" aria-labelledby="guide-12-title">
+<h3 id="guide-12-title">12. Export and share</h3>
+<p>Tap <strong>⋮</strong>, then <strong>Export song</strong>.</p>
+<ul>
+  <li><strong>Simple:</strong> choose a format and tap <strong>Export and share</strong>.</li>
+  <li><strong>Advanced:</strong> also choose the quality, sample rate, stereo or mono, and whole song or loop only.</li>
+</ul>
+<table>
+  <thead><tr><th scope="col">Format</th><th scope="col">Best for</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">MP3</th><td>Sending to people</td></tr>
+    <tr><th scope="row">WAV</th><td>Mixing, mastering and uploading</td></tr>
+    <tr><th scope="row">FLAC</th><td>Full quality in a smaller file</td></tr>
+    <tr><th scope="row">M4A</th><td>Phones and video</td></tr>
+  </tbody>
+</table>
+</article>
+
+<article class="leaf" id="guide-13" tabindex="-1" aria-labelledby="guide-13-title">
+<h3 id="guide-13-title">13. Saving and backup</h3>
+<ul>
+  <li>Songs save by themselves while you work.</li>
+  <li><strong>Earlier versions</strong> keeps the last five times you opened a song. Tap <strong>Go back to this</strong> to restore one.</li>
+  <li><strong>Share song file</strong> packs the whole song into one file. Keep it somewhere safe, or open it on another phone with <strong>Open song file</strong>.</li>
+</ul>
+<p><strong>Important:</strong> uninstalling Pocketrack deletes your songs from the phone. Share your song files first.</p>
+</article>
+
+<article class="leaf" id="guide-14" tabindex="-1" aria-labelledby="guide-14-title">
+<h3 id="guide-14-title">14. Problems and answers</h3>
+<h4>I hear nothing.</h4>
+<p>Turn up your phone's volume. Check that the track isn't muted (<strong>M</strong>) and no other track is on solo (<strong>S</strong>).</p>
+<h4>My recording sounds late.</h4>
+<p>Use wired headphones. If it's still late, open <strong>⋮ &gt; Settings</strong> and raise <strong>Take offset</strong> a little.</p>
+<h4>The app doesn't record my voice.</h4>
+<p>Allow the microphone in Android settings, and close other apps that may be using it. Also check that an audio track is selected.</p>
+<h4>Pressing Record only stops the song.</h4>
+<p>The song was playing. Press <strong>Record</strong> again once it has stopped.</p>
+<h4>Split doesn't work.</h4>
+<p>Move the playhead over the clip first.</p>
+<h4>I can't change the sample rate.</h4>
+<p>Go back to the home screen. It can't be changed while a song is open.</p>
+<h4>I made a mistake.</h4>
+<p>Tap <strong>Undo</strong>. If you deleted a song, tap <strong>Undo</strong> in the message that appears.</p>
+</article>
+
+<article class="leaf" id="guide-15" tabindex="-1" aria-labelledby="guide-15-title">
+<h3 id="guide-15-title">15. Privacy</h3>
+<p>Pocketrack has no ads, account or tracking, and no internet permission. Your songs stay on your device unless you share them or have Android backup turned on.</p>
+<p><strong>Support:</strong> <a href="mailto:contact@lelumjayasooriya.com">contact@lelumjayasooriya.com</a></p>
+</article>
+</div>
+<div class="turn" hidden>
+  <button type="button">Back</button>
+  <p role="status"></p>
+  <button type="button">Next</button>
+</div>
+  </div>
+</section>
+
 <section class="last yellow">
   <h2>Make your first song.</h2>
-  <p class="soon">Coming soon to Google Play</p>
+  <a class="play" href="https://play.google.com/store/apps/details?id=com.geniusbuild.daw"><img src="assets/google-play-badge.png" width="646" height="250" alt="Get it on Google Play"></a>
 </section>
 
 </main>
 <footer>
-  <span>© 2026 Genius Build</span>
+  <span>© 2026 Genius Build. Google Play and the Google Play logo are trademarks of Google LLC.</span>
   <nav aria-label="Footer">
     <a href="support.html">Support</a>
     <a href="privacy.html">Privacy</a>
